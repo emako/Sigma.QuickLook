@@ -1,0 +1,8 @@
+{
+  "preview": "Mit QuickLook anzeigen",
+  "selectOne": "Wählen Sie eine Datei oder einen Ordner aus.",
+  "notFound": "Starten Sie QuickLook oder geben Sie in den Erweiterungseinstellungen den vollständigen Pfad zu QuickLook.exe ein.",
+  "failed": "Vorschau fehlgeschlagen. Prüfen Sie, ob QuickLook läuft und die Erweiterung Befehle ausführen darf.",
+  "settings.executable": "QuickLook-Programmdatei",
+  "settings.executableDescription": "Für die automatische Suche leer lassen oder den vollständigen Pfad zu QuickLook.exe eingeben."
+}

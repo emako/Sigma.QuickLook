@@ -1,0 +1,8 @@
+{
+  "preview": "QuickLook でプレビュー",
+  "selectOne": "ファイルまたはフォルダーを 1 つ選択してください。",
+  "notFound": "QuickLook を起動するか、拡張機能の設定で QuickLook.exe のフルパスを指定してください。",
+  "failed": "プレビューを開けません。QuickLook が起動中で、拡張機能にコマンドの実行が許可されているか確認してください。",
+  "settings.executable": "QuickLook の実行ファイル",
+  "settings.executableDescription": "空欄にすると自動で検出します。手動で指定する場合は QuickLook.exe のフルパスを入力してください。"
+}

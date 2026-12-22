@@ -1,0 +1,24 @@
+{
+  "id": "ql-win.quicklook",
+  "name": "QuickLook",
+  "version": "0.1.0",
+  "repository": "https://github.com/QL-Win/QuickLook/issues/1960",
+  "license": "GPL-3.0-or-later",
+  "extensionType": "api",
+  "type": "module",
+  "main": "index.js",
+  "platforms": ["windows"],
+  "engines": { "sigmaFileManager": ">=2.3.0", "extensionApi": ">=1.11.0" },
+  "permissions": ["commands", "contextMenu", "notifications", "shell"],
+  "activationEvents": ["onStartup"],
+  "contributes": {
+    "commands": [{ "id": "preview", "title": "QuickLook", "icon": "Eye" }],
+    "keybindings": [{ "command": "preview", "key": "Ctrl+Shift+Q", "when": "singleSelected" }],
+    "configuration": {
+      "title": "QuickLook",
+      "properties": {
+        "executable": { "type": "string", "default": "", "description": "QuickLook.exe" }
+      }
+    }
+  }
+}

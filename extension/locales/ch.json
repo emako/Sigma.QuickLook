@@ -1,0 +1,8 @@
+{
+  "preview": "使用 QuickLook 预览",
+  "selectOne": "请选择一个文件或文件夹。",
+  "notFound": "请启动 QuickLook，或在扩展设置中填写 QuickLook.exe 的完整路径。",
+  "failed": "无法打开预览。请检查 QuickLook 是否正在运行，以及扩展是否有执行命令的权限。",
+  "settings.executable": "QuickLook 程序路径",
+  "settings.executableDescription": "留空自动查找，或填写 QuickLook.exe 的完整路径。"
+}

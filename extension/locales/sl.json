@@ -1,0 +1,8 @@
+{
+  "preview": "Predogled s programom QuickLook",
+  "selectOne": "Izberite eno datoteko ali mapo.",
+  "notFound": "Zaženite QuickLook ali v nastavitvah razširitve vnesite celotno pot do QuickLook.exe.",
+  "failed": "Predogleda ni mogoče odpreti. Preverite, ali QuickLook deluje in ali sme razširitev izvajati ukaze.",
+  "settings.executable": "Pot do programa QuickLook",
+  "settings.executableDescription": "Za samodejno zaznavanje pustite prazno ali vnesite celotno pot do QuickLook.exe."
+}

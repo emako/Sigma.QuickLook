@@ -1,0 +1,8 @@
+{
+  "preview": "תצוגה מקדימה באמצעות QuickLook",
+  "selectOne": "יש לבחור קובץ אחד או תיקייה אחת.",
+  "notFound": "יש להפעיל את QuickLook או להזין את הנתיב המלא אל QuickLook.exe בהגדרות ההרחבה.",
+  "failed": "פתיחת התצוגה המקדימה נכשלה. יש לוודא ש־QuickLook פועל ושההרחבה רשאית להפעיל פקודות.",
+  "settings.executable": "נתיב התוכנית QuickLook",
+  "settings.executableDescription": "לזיהוי אוטומטי יש להשאיר ריק, או להזין את הנתיב המלא אל QuickLook.exe."
+}

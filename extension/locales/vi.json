@@ -1,0 +1,8 @@
+{
+  "preview": "Xem trước bằng QuickLook",
+  "selectOne": "Chọn một tệp hoặc thư mục.",
+  "notFound": "Khởi động QuickLook hoặc nhập đường dẫn đầy đủ đến QuickLook.exe trong phần cài đặt tiện ích.",
+  "failed": "Không thể mở bản xem trước. Hãy kiểm tra xem QuickLook có đang chạy và tiện ích có quyền chạy lệnh hay không.",
+  "settings.executable": "Đường dẫn đến QuickLook",
+  "settings.executableDescription": "Để trống để tự động tìm hoặc nhập đường dẫn đầy đủ đến QuickLook.exe."
+}

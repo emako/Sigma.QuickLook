@@ -1,0 +1,8 @@
+{
+  "preview": "Vista previa con QuickLook",
+  "selectOne": "Selecciona un archivo o una carpeta.",
+  "notFound": "Inicia QuickLook o indica la ruta completa de QuickLook.exe en los ajustes de la extensión.",
+  "failed": "No se pudo abrir la vista previa. Comprueba que QuickLook esté en ejecución y que la extensión pueda ejecutar comandos.",
+  "settings.executable": "Ejecutable de QuickLook",
+  "settings.executableDescription": "Déjalo en blanco para la detección automática o indica la ruta completa de QuickLook.exe."
+}

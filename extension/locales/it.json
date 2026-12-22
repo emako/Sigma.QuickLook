@@ -1,0 +1,8 @@
+{
+  "preview": "Anteprima con QuickLook",
+  "selectOne": "Seleziona un file o una cartella.",
+  "notFound": "Avvia QuickLook o indica il percorso completo di QuickLook.exe nelle impostazioni dell’estensione.",
+  "failed": "Anteprima non disponibile. Verifica che QuickLook sia in esecuzione e che l’estensione possa eseguire comandi.",
+  "settings.executable": "Eseguibile di QuickLook",
+  "settings.executableDescription": "Lascia vuoto per il rilevamento automatico o inserisci il percorso completo di QuickLook.exe."
+}

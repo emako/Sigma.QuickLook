@@ -1,0 +1,8 @@
+{
+  "preview": "پیش‌نمایش با QuickLook",
+  "selectOne": "یک فایل یا پوشه انتخاب کنید.",
+  "notFound": "QuickLook را اجرا کنید یا مسیر کامل QuickLook.exe را در تنظیمات افزونه وارد کنید.",
+  "failed": "پیش‌نمایش باز نشد. بررسی کنید که QuickLook در حال اجرا باشد و افزونه اجازهٔ اجرای فرمان داشته باشد.",
+  "settings.executable": "مسیر برنامهٔ QuickLook",
+  "settings.executableDescription": "برای تشخیص خودکار خالی بگذارید یا مسیر کامل QuickLook.exe را وارد کنید."
+}

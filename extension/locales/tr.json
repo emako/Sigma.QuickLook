@@ -1,0 +1,8 @@
+{
+  "preview": "QuickLook ile önizle",
+  "selectOne": "Bir dosya veya klasör seçin.",
+  "notFound": "QuickLook uygulamasını başlatın veya uzantı ayarlarında QuickLook.exe dosyasının tam yolunu belirtin.",
+  "failed": "Önizleme açılamadı. QuickLook uygulamasının çalıştığını ve uzantının komut çalıştırabildiğini kontrol edin.",
+  "settings.executable": "QuickLook uygulama yolu",
+  "settings.executableDescription": "Otomatik algılama için boş bırakın veya QuickLook.exe dosyasının tam yolunu girin."
+}

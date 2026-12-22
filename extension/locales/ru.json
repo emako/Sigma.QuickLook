@@ -1,0 +1,8 @@
+{
+  "preview": "Предпросмотр в QuickLook",
+  "selectOne": "Выберите один файл или папку.",
+  "notFound": "Запустите QuickLook или укажите полный путь к QuickLook.exe в настройках расширения.",
+  "failed": "Не удалось открыть предпросмотр. Убедитесь, что QuickLook запущен и расширению разрешено выполнять команды.",
+  "settings.executable": "Путь к QuickLook",
+  "settings.executableDescription": "Оставьте поле пустым для автоматического поиска или укажите полный путь к QuickLook.exe."
+}

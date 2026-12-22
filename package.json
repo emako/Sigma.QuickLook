@@ -1,0 +1,16 @@
+{
+  "name": "sigma-quicklook",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node scripts/build.mjs",
+    "test": "npm run build && node --test"
+  },
+  "devDependencies": {
+    "@sigma-file-manager/api": "1.11.0",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "typescript": "5.9.3"
+  }
+}

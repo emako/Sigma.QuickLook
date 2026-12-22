@@ -1,0 +1,8 @@
+{
+  "preview": "QuickLook में पूर्वावलोकन करें",
+  "selectOne": "एक फ़ाइल या फ़ोल्डर चुनें।",
+  "notFound": "QuickLook चालू करें या एक्सटेंशन की सेटिंग में QuickLook.exe का पूरा पथ दर्ज करें।",
+  "failed": "पूर्वावलोकन नहीं खुल सका। जाँचें कि QuickLook चल रहा है और एक्सटेंशन को कमांड चलाने की अनुमति है।",
+  "settings.executable": "QuickLook का पथ",
+  "settings.executableDescription": "स्वतः खोजने के लिए खाली छोड़ें या QuickLook.exe का पूरा पथ दर्ज करें।"
+}

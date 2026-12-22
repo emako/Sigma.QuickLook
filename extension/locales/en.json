@@ -1,0 +1,8 @@
+{
+  "preview": "Preview with QuickLook",
+  "selectOne": "Select one file or folder.",
+  "notFound": "Start QuickLook or set the full path to QuickLook.exe in the extension settings.",
+  "failed": "Could not open the preview. Check that QuickLook is running and the extension can run commands.",
+  "settings.executable": "QuickLook executable",
+  "settings.executableDescription": "Leave blank to detect QuickLook automatically, or enter the full path to QuickLook.exe."
+}

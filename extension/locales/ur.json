@@ -1,0 +1,8 @@
+{
+  "preview": "QuickLook میں پیش منظر دیکھیں",
+  "selectOne": "ایک فائل یا فولڈر منتخب کریں۔",
+  "notFound": "QuickLook چلائیں یا ایکسٹینشن کی ترتیبات میں QuickLook.exe کا مکمل راستہ درج کریں۔",
+  "failed": "پیش منظر نہیں کھل سکا۔ دیکھیں کہ QuickLook چل رہا ہے اور ایکسٹینشن کو کمانڈ چلانے کی اجازت ہے۔",
+  "settings.executable": "QuickLook کا راستہ",
+  "settings.executableDescription": "خودکار تلاش کے لیے خالی چھوڑیں یا QuickLook.exe کا مکمل راستہ درج کریں۔"
+}
