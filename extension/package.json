@@ -1,7 +1,7 @@
 {
   "id": "ql-win.quicklook",
   "name": "QuickLook",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "repository": "https://github.com/QL-Win/QuickLook/issues/1960",
   "license": "GPL-3.0-or-later",
   "extensionType": "api",
