@@ -16,7 +16,15 @@ Select one item and press **Ctrl+Shift+Q**. You can also choose **Preview with Q
 
 - Press the shortcut again on the same item to close the preview.
 - Use the arrow keys to select another item while the preview is open.
-- To use **Space**, first reassign Sigma’s built-in Quick View shortcut, then bind Space to the QuickLook command in Sigma’s shortcut settings.
+
+## Use Space for QuickLook
+
+1. In Sigma, open **Settings → Shortcuts**.
+2. Under **Local shortcuts (app scope)**, find the QuickLook command assigned to **Ctrl+Shift+Q**.
+3. Click the command row and press **Space**.
+4. If Sigma reports a conflict with its built-in **Quick View**, click **Replace** to move the Space binding to QuickLook. If there is no conflict, click **Save**.
+
+Select a file in Sigma and press **Space** to open the preview. Press **Space** again to close it. This shortcut applies only within Sigma.
 
 ## QuickLook location
 
